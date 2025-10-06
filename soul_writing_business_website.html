@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soul Writing — Professional Academic Writing Services</title>
+  <meta name="description" content="Soul Writing — professional academic writing services: essays, dissertations, research papers, editing, PowerPoints and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#0b2340;
+      --gold:#c79a2b;
+      --muted:#5b6b7a;
+      --card:#f8f9fb;
+      --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;color:var(--navy);background:#fff;line-height:1.5}
+    header{background:linear-gradient(90deg, rgba(11,35,64,1) 0%, rgba(6,26,48,1) 100%);color:white;position:sticky;top:0;z-index:50}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+    /* Navbar */
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:10px;background:var(--gold);display:flex;align-items:center;justify-content:center;color:var(--navy);font-weight:800}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600}
+    .cta{background:var(--gold);color:var(--navy);padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{padding:56px 0;display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+    .hero h1{font-size:36px;margin:0 0 12px}
+    .hero p{color:var(--card);color:#d8e0ea;margin:0 0 18px}
+    .hero .lead{color:#e6eef8}
+    .card{background:rgba(255,255,255,0.06);padding:22px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.4)}
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+    .feature{background:rgba(255,255,255,0.03);padding:10px;border-radius:10px;font-size:14px}
+
+    /* Sections */
+    section{padding:56px 0}
+    h2{color:var(--navy);margin:0 0 16px}
+    p.lead-muted{color:var(--muted);max-width:72ch}
+
+    /* Services */
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(11,35,64,0.06)}
+    .service h3{margin-top:0}
+
+    /* Pricing */
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .price{border-radius:12px;padding:20px;background:white;box-shadow:0 6px 20px rgba(11,35,64,0.06)}
+    .price .tag{display:inline-block;padding:6px 10px;border-radius:8px;background:var(--gold);color:var(--navy);font-weight:700}
+
+    /* Testimonials */
+    .test-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .test{background:#fff;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(11,35,64,0.04)}
+    .meta{display:flex;gap:12px;align-items:center}
+    .avatar{width:46px;height:46px;border-radius:50%;background:#e6eef8;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--navy)}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 380px;gap:18px}
+    form{background:var(--card);padding:18px;border-radius:12px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #dfe7ef;margin-top:8px}
+    button{background:var(--navy);color:white;padding:10px 14px;border-radius:10px;border:0;cursor:pointer}
+
+    footer{background:#f6f8fb;padding:28px 0;color:var(--muted)}
+
+    /* Responsive */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .pricing{grid-template-columns:repeat(2,1fr)}
+      .test-grid{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      nav ul{display:none}
+      .mobile-toggle{display:inline-block}
+    }
+    @media(max-width:520px){
+      .services-grid{grid-template-columns:1fr}
+      .pricing{grid-template-columns:1fr}
+    }
+    .mobile-toggle{display:none;background:transparent;border:0;color:white;font-weight:700}
+    .mobile-menu{display:none}
+    .mobile-menu.open{display:block;padding:12px;background:linear-gradient(180deg, rgba(11,35,64,1), rgba(6,26,48,1));}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">SW</div>
+        <div>
+          <div style="font-weight:800">Soul Writing</div>
+          <div style="font-size:12px;line-height:1;color:rgba(255,255,255,0.8)">Professional Academic Writing</div>
+        </div>
+      </div>
+
+      <nav>
+        <button class="mobile-toggle" aria-label="menu" onclick="toggleMobile()">☰</button>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="cta" href="#contact">Get a Quote</a>
+    </div>
+    <div id="mobileMenu" class="mobile-menu">
+      <div class="container">
+        <a href="#home">Home</a><br>
+        <a href="#services">Services</a><br>
+        <a href="#pricing">Pricing</a><br>
+        <a href="#testimonials">Testimonials</a><br>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div>
+        <h1>Soul Writing — Academic writing done with care & integrity</h1>
+        <p class="lead">High-quality essays, dissertations, research papers, and professional editing for students and researchers. Confidential, on-time delivery with thorough referencing and original work.</p>
+        <div style="display:flex;gap:12px">
+          <a class="cta" href="#contact">Request a Quote</a>
+          <a style="background:transparent;border:1px solid rgba(255,255,255,0.12);padding:10px 14px;border-radius:10px;color:#e6eef8;text-decoration:none" href="#services">Explore Services</a>
+        </div>
+
+        <div style="margin-top:20px" class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-size:13px;color:#cfe2ff">Trusted by students & professionals</div>
+              <div style="font-weight:700;font-size:18px">On-time delivery • Confidential • 24/7 Support</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-weight:700;font-size:20px">4.9/5</div>
+              <div style="font-size:12px;color:#d6e6ff">Based on client feedback</div>
+            </div>
+          </div>
+
+          <div class="features">
+            <div class="feature">Custom research & writing</div>
+            <div class="feature">APA / MLA / Chicago referencing</div>
+            <div class="feature">Plagiarism-free guarantee</div>
+            <div class="feature">Formatting & PowerPoint delivery</div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin:0 0 8px">Quick Quote</h3>
+          <form onsubmit="return quickQuote(event)">
+            <label>Service</label>
+            <select id="qService"><option>Essay</option><option>Dissertation</option><option>Research paper</option><option>Editing</option><option>PowerPoint</option></select>
+            <label>Pages / Slides</label>
+            <input id="qPages" type="number" min="1" value="1" />
+            <label>Deadline (days)</label>
+            <input id="qDeadline" type="number" min="1" value="7" />
+            <div style="margin-top:12px;display:flex;gap:8px">
+              <button type="submit">Estimate</button>
+              <a style="background:transparent;border:1px solid rgba(11,35,64,0.08);padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--navy)" href="#contact">Contact</a>
+            </div>
+            <div id="qResult" style="margin-top:12px;color:var(--navy);font-weight:700"></div>
+          </form>
+        </div>
+      </aside>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <p class="lead-muted">We provide a full suite of academic support services tailored to your needs. All work is original, researched, and formatted to your preferred style.</p>
+      <div style="height:18px"></div>
+      <div class="services-grid">
+        <div class="service">
+          <h3>Custom Essays</h3>
+          <p class="muted">Well-researched essays with clear structure and academic voice.</p>
+          <ul class="muted"><li>Argument development</li><li>Critical analysis</li><li>Referencing & citations</li></ul>
+        </div>
+        <div class="service">
+          <h3>Dissertations & Theses</h3>
+          <p class="muted">Support across chapters, methodology, data analysis, and literature review.</p>
+        </div>
+        <div class="service">
+          <h3>Research Papers</h3>
+          <p class="muted">Original research, literature synthesis, and academic formatting.</p>
+        </div>
+        <div class="service">
+          <h3>Editing & Proofreading</h3>
+          <p class="muted">Language polishing, structure improvements, and formatting checks.</p>
+        </div>
+        <div class="service">
+          <h3>Presentations</h3>
+          <p class="muted">Professional PowerPoint slides that match your written work.</p>
+        </div>
+        <div class="service">
+          <h3>Referencing & Formatting</h3>
+          <p class="muted">APA, MLA, Chicago, IEEE and more — accurately formatted.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing (Example)</h2>
+      <p class="lead-muted">Transparent pricing — final quotes may vary depending on complexity, research required, and deadline. Contact us for an exact quote.</p>
+      <div style="height:18px"></div>
+      <div class="pricing">
+        <div class="price">
+          <div class="tag">Starter</div>
+          <h3>Basic Essay</h3>
+          <p class="muted">From $35 / page — ideal for simple assignments with standard referencing.</p>
+          <ul class="muted"><li>Original content</li><li>1 revision</li><li>Standard referencing</li></ul>
+        </div>
+        <div class="price">
+          <div class="tag">Standard</div>
+          <h3>Research & Reports</h3>
+          <p class="muted">From $65 / page — includes research, references, and two revisions.</p>
+          <ul class="muted"><li>Deeper research</li><li>Methodology support</li><li>Formatting</li></ul>
+        </div>
+        <div class="price">
+          <div class="tag">Premium</div>
+          <h3>Dissertations</h3>
+          <p class="muted">Custom quote — comprehensive support for full dissertations and theses.</p>
+          <ul class="muted"><li>Full chapter support</li><li>Data analysis</li><li>Unlimited revisions</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <h2>Testimonials</h2>
+      <p class="lead-muted">Real feedback from clients — names anonymized for privacy.</p>
+      <div style="height:18px"></div>
+      <div class="test-grid">
+        <div class="test">
+          <div class="meta"><div class="avatar">A</div><div><strong>Alex</strong><div class="muted">Master's student</div></div></div>
+          <p class="muted" style="margin-top:8px">"Soul Writing delivered a well-referenced dissertation chapter on time. Communication was clear and professional."</p>
+        </div>
+        <div class="test">
+          <div class="meta"><div class="avatar">M</div><div><strong>Maria</strong><div class="muted">Undergraduate</div></div></div>
+          <p class="muted" style="margin-top:8px">"Excellent editing service — my grade improved after the language and structure edits."</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact & Order</h2>
+      <p class="lead-muted">Ready to start? Fill the form or email us directly. We'll respond within 24 hours.</p>
+      <div style="height:18px"></div>
+      <div class="contact-grid">
+        <form onsubmit="return submitForm(event)">
+          <label>Full name</label>
+          <input id="name" required />
+          <label>Email</label>
+          <input id="email" type="email" required />
+          <label>Service</label>
+          <select id="service">
+            <option>Essay</option>
+            <option>Dissertation</option>
+            <option>Research paper</option>
+            <option>Editing</option>
+            <option>Presentation</option>
+          </select>
+          <label>Details / Instructions</label>
+          <textarea id="details" rows="5" required></textarea>
+          <label>Deadline (date)</label>
+          <input id="deadline" type="date" required />
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <button type="submit">Send Request</button>
+            <a style="align-self:center;text-decoration:none;color:var(--muted)" href="mailto:hello@soulwriting.com">Or email: hello@soulwriting.com</a>
+          </div>
+          <div id="formMsg" style="margin-top:10px;color:var(--navy);font-weight:700"></div>
+        </form>
+
+        <aside>
+          <div style="background:var(--card);padding:18px;border-radius:12px">
+            <h4 style="margin-top:0">Contact info</h4>
+            <p class="muted">Email: <a href="mailto:hello@soulwriting.com">hello@soulwriting.com</a><br>WhatsApp: +254 700 000 000 (update me with your number)</p>
+            <h4>Why choose us?</h4>
+            <ul class="muted"><li>Confidential & secure</li><li>Experienced academic writers</li><li>Plagiarism checks</li></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <strong>Soul Writing</strong><div class="muted" style="font-size:13px">Professional Academic Writing Services</div>
+      </div>
+      <div class="muted">© Soul Writing — All rights reserved</div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobile(){
+      const m=document.getElementById('mobileMenu');m.classList.toggle('open');
+    }
+
+    function quickQuote(e){
+      e.preventDefault();
+      const service=document.getElementById('qService').value;
+      const pages=Number(document.getElementById('qPages').value)||1;
+      const days=Number(document.getElementById('qDeadline').value)||7;
+      // Simple pricing heuristic (example)
+      let base=30; // per page
+      if(service.toLowerCase().includes('dissertation')) base=80;
+      if(service.toLowerCase().includes('powerpoint')) base=20;
+      // urgency multiplier
+      const mult = days<=3?1.6: days<=7?1.2:1.0;
+      const estimate=Math.max(25, Math.round(base * pages * mult));
+      document.getElementById('qResult').textContent = 'Estimated starting price: $' + estimate;
+      return false;
+    }
+
+    function submitForm(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const service=document.getElementById('service').value;
+      const details=document.getElementById('details').value.trim();
+      const deadline=document.getElementById('deadline').value;
+      if(!name||!email||!details||!deadline){
+        document.getElementById('formMsg').textContent='Please complete all required fields.';
+        return false;
+      }
+      // This template does not include a backend. We'll open the user's email client with a prefilled message.
+      const subj = encodeURIComponent('Order request — ' + service + ' — ' + name);
+      const body = encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nService: '+service+'\nDeadline: '+deadline+'\n\nDetails:\n'+details);
+      window.location.href = 'mailto:hello@soulwriting.com?subject='+subj+'&body='+body;
+      document.getElementById('formMsg').textContent='Opening your email client to complete the request...';
+      return false;
+    }
+  </script>
+</body>
+</html>
